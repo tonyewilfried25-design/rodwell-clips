@@ -1,0 +1,10 @@
+# Videos, clips, results and downloaded models stay on this computer
+data/
+
+__pycache__/
+*.pyc
+.venv/
+.env
+*.zip
+.DS_Store
+Thumbs.db
